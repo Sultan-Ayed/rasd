@@ -2,3 +2,5 @@
 .github
 wrangler.jsonc
 .assetsignore
+worker
+node_modules
